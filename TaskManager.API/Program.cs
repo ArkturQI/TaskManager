@@ -22,10 +22,13 @@ builder.Services.AddDbContext<TaskManagerDbContext>(options =>
 // 3. DI: Repository
 builder.Services.AddScoped<IProjectRepository, ProjectRepository>();
 builder.Services.AddScoped<IEmployeeRepository, EmployeeRepository>();
-
+builder.Services.AddScoped<IProjectTaskRepository, TaskRepository>();
 // 4. DI: Services
 builder.Services.AddScoped<IProjectService, ProjectService>();
 builder.Services.AddScoped<IEmployeeService, EmployeeService>();
+builder.Services.AddScoped<IProjectTaskService, ProjectTaskService>();
+
+;
 
 var app = builder.Build();
 

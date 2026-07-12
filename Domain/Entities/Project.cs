@@ -20,5 +20,6 @@ namespace Domain.Entities
         public Employee? Manager { get; set; }
 
         public List<Employee> Employees { get; set; } = new();
+        public List<ProjectTask> Tasks { get; set; } = new();
     }
 }
