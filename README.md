@@ -13,15 +13,13 @@ ASP.NET Core Web API for task and project management built with Clean Architectu
 - **RESTful API**: Standard HTTP methods and status codes
 
 ## 🏗️ Architecture
-
+```
+TaskManager/
 ├── Domain/ # Entities, Enums, Interfaces
-|
 ├── Application/ # DTOs, Services, Interfaces
-|
 ├── Infrastructure/ # DbContext, Repositories, Migrations
-|
-|──TaskManager.API/ # Controllers, Program.cs
-
+└── TaskManager.API/ # Controllers, Program.cs
+```
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -34,17 +32,21 @@ ASP.NET Core Web API for task and project management built with Clean Architectu
 ```bash
 git clone https://github.com/ArkturQI/TaskManager.git
 cd TaskManager
-
+```
 2. Update connection string in appsettings.json:
-
+```bash
 "ConnectionStrings": {
   "DefaultConnection": "Host=localhost;Database=TaskManagerDb;Username=postgres;Password=yourpassword"
 }
-
-3. migrations: dotnet ef database update
-
-4. Run: dotnet run --project TaskManager.API
-
+```
+3. migrations:
+```bash
+dotnet ef database update
+```
+4. Run:
+```bash
+dotnet run --project TaskManager.API
+```
 
 ## 🔧 Technologies
 
