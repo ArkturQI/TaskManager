@@ -7,7 +7,6 @@ ASP.NET Core Web API for task and project management built with Clean Architectu
 - **Project Management**: Create, read, update, delete projects
 - **Task Management**: Manage tasks with status, priority, and assignments
 - **Employee Management**: Track employees and their assignments
-- **Role-Based Access Control**: Three roles (Admin, Project Manager, Employee)
 - **Clean Architecture**: Domain, Application, Infrastructure, API layers
 - **Entity Framework Core**: Code-first approach with PostgreSQL
 - **RESTful API**: Standard HTTP methods and status codes
